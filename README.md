@@ -19,6 +19,18 @@ https://btc-tournament-mcp.orange-tooth-5ef1.workers.dev/mcp
 - Forecast storage and Telegram message delivery are not currently implemented.
 - The `/mcp` endpoint is publicly accessible and does not currently require authentication.
 
-## Deployment
+## Deploy
 
-This MCP server is deployed as a Cloudflare Worker.
+Install Wrangler, then run:
+
+```bash
+npx wrangler deploy
+```
+
+To run locally:
+
+```bash
+npx wrangler dev
+```
+
+The deployment configuration is in `wrangler.toml`.
